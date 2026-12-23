@@ -1,0 +1,17 @@
+{
+  "source_file": "data/raw/kla_startup_raw.out",
+  "record_count": 301,
+  "time_step_index_start": 0,
+  "time_step_index_end": 300,
+  "flow_time_start_s": 0.0,
+  "flow_time_end_s": 3.0,
+  "uniform_flow_time_interval_s": 0.01,
+  "initial_kla_reported": 0.0,
+  "final_kla_reported": 0.05700247276581507,
+  "maximum_kla_reported": 0.05700247276581507,
+  "kla_monotonic_non_decreasing": true,
+  "kla_unit": null,
+  "kla_unit_note": "The source report does not document the unit; confirm it before interpreting the values.",
+  "steady_state_average": null,
+  "steady_state_note": "Not computed: no statistically steady averaging interval has been documented for the supplied startup record."
+}
