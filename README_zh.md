@@ -1,7 +1,5 @@
 # 工业酶化反应罐滑移网格与 PBM 仿真
 
-[English README](README.md) · [模型说明](docs/model-setup.md) · [kLa 说明](docs/kla-definition.md)
-
 > **第一版内容：** 反应罐几何、启动阶段结果与可复现的后处理流程。后续版本将持续补充模型参数和求解文件。
 
 ## 项目简介
